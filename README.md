@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Semre Demssie</h1>
 
 <h3 align="center">
-  Full-Stack Developer • Information Technology • Ethiopia 🇪🇹
+  Full-Stack Developer 
 </h3>
 
 <p align="center">
@@ -20,12 +20,11 @@
 I'm an **Information Technology student and Full-Stack Developer** passionate about building practical, scalable, and user-friendly web applications.
 
 - 💻 Full-Stack Web Developer
-- 🎓 Information Technology Student
 - 🚀 Building real-world web applications
 - 🌱 Currently improving my backend architecture and system design skills
 - 🔧 Interested in APIs, databases, authentication, and scalable systems
 - 🤝 Open to internships, collaborations, and development opportunities
-- 📍 Ethiopia 🇪🇹
+
 
 ---
 
