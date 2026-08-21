@@ -55,40 +55,6 @@ I'm an **Information Technology student and Full-Stack Developer** passionate ab
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,composer,linux,docker" />
 </p>
 
----
-
-## 🚀 Featured Projects
-
-### 🏨 HRandMS — Hotel Management System
-
-A hotel management system designed to manage hotel operations and related workflows.
-
-**Tech:** Laravel • PHP • MySQL • Vue.js
-
-🔗 [View Repository](https://github.com/santa36264/HRandMS)
-
----
-
-### 🌐 Personal Portfolio
-
-A personal developer portfolio showcasing my skills, projects, experience, and work.
-
-**Tech:** Vue.js • JavaScript • HTML • CSS
-
-🔗 [View Repository](https://github.com/santa36264/portfolio)
-
----
-
-### 🌦️ Weather Dashboard
-
-A modern weather dashboard providing live weather information and forecasts using a weather API.
-
-**Tech:** JavaScript • API Integration • Web Development
-
-🔗 [View Repository](https://github.com/santa36264/weather-dashboard)
-
----
-
 ## 📚 Currently Learning
 
 ```text
