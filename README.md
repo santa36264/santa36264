@@ -1,186 +1,133 @@
+<!-- Animated waving header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Semre%20Demssie&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20IT%20Student&descSize=20&descAlignY=58" alt="Semre Demssie header" />
 
-<!--
-  GitHub Profile README
-  Name: Semre Demssie
-  Username: santa36264
--->
-
-<!-- ANIMATED HEADER -->
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=200&section=header&text=Semre%20Demssie&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Building%20Digital%20Solutions&descSize=16&descAlignY=58&animation=fadeIn" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Laravel+%7C+Vue.js+%7C+React.js;Building+Real-World+Applications;Learning+System+Design+%26+Backend+Architecture" alt="Typing SVG" />
-</a>
-
-<p>
+<!-- Typing animation -->
+<p align="center">
   <a href="https://github.com/santa36264">
-    <img src="https://komarev.com/ghpvc/?username=santa36264&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views"/>
-  </a>
-  <a href="https://github.com/santa36264?tab=followers">
-    <img src="https://img.shields.io/github/followers/santa36264?label=Followers&style=for-the-badge&color=2563eb" alt="GitHub Followers"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0E75B6&center=true&vCenter=true&width=700&height=50&lines=Full-Stack+Web+Developer;Laravel+%C2%B7+Node.js+%C2%B7+React+%C2%B7+Vue;Building+scalable%2C+user-friendly+web+apps;Open+to+internships+%26+collaborations" alt="Typing animation" />
   </a>
 </p>
 
-</div>
+<p align="center">
+  <a href="https://github.com/santa36264">
+    <img src="https://komarev.com/ghpvc/?username=santa36264&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  </a>
+  <a href="https://github.com/santa36264?tab=followers">
+    <img src="https://img.shields.io/github/followers/santa36264?label=Followers&style=flat&color=0e75b6" alt="GitHub Followers" />
+  </a>
+  <img src="https://img.shields.io/badge/Open%20to-Internships-2ea44f?style=flat" alt="Open to internships" />
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Semre Demssie**, an Information Technology student and Full-Stack Developer from Ethiopia.
-
-I enjoy transforming ideas into practical digital solutions through clean code, thoughtful architecture, and user-friendly interfaces.
-
-My primary focus is building full-stack web applications, developing reliable backend systems, and solving real-world problems through technology.
+I'm an **Information Technology student and Full-Stack Developer** passionate about building practical, scalable, and user-friendly web applications.
 
 - 💻 Full-Stack Web Developer
-- 🚀 Building real-world software applications
-- 🔭 Working with Laravel, Vue.js, React.js, and Node.js
-- 🏗️ Interested in backend architecture and system design
-- 🔐 Exploring API security, authentication, and database optimization
-- 🌱 Continuously learning and improving my engineering skills
-- 🤝 Open to internships, freelance projects, and collaborations
+- 🚀 Building real-world web applications
+- 🌱 Currently improving my backend architecture and system design skills
+- 🔧 Interested in APIs, databases, authentication, and scalable systems
+- 🤝 Open to internships, collaborations, and development opportunities
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Tech Stack
 
-### Frontend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,vue,react,nextjs,tailwind,vite&theme=dark" />
-</p>
-
-### Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express&theme=dark" />
-</p>
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,redis,supabase&theme=dark" />
-</p>
-
-### Development Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,composer,linux,docker&theme=dark" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 🏨 Hotel Management System
-A comprehensive hotel management platform designed to digitize hotel operations.
-
-- Room and reservation management
-- Guest booking workflows
-- Online payment integration
-- Administrative and reception dashboards
-
-**Tech Stack:** Laravel · Vue.js · MySQL · Tailwind CSS
-
-### 💊 Pharmacy Management System
-A full-stack application designed to manage pharmacy operations and inventory.
-
-- Product and inventory management
-- Database-driven business operations
-- Responsive user interface
-- Backend API integration
-
-**Tech Stack:** Laravel · Vue.js · MySQL
-
-### 🎓 University Internship Management System
-A multi-role platform designed to manage university internship workflows.
-
-- Student internship management
-- Academic and company supervisor workflows
-- Department-based access control
-- Role-based dashboards
-
-**Tech Stack:** React.js · Node.js · Express.js · Prisma · MySQL
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=santa36264&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santa36264&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=santa36264&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-</div>
-
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/santa36264/santa36264/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%"/>
-
-</div>
+<table align="center">
+  <tr>
+    <td align="center" width="140"><b>🎨 Frontend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,vue,react,nextjs,tailwind,vite" alt="Frontend" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>⚙️ Backend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,python,django" alt="Backend" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🗄️ Database</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,redis,supabase" alt="Database" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🧰 Tools</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,composer,linux,docker" alt="Tools" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 📚 Currently Learning
 
-```text
-Backend Architecture
-        ↓
-REST API Development & Security
-        ↓
-Advanced Database Design
-        ↓
-System Design & Scalability
-        ↓
-Docker & Application Deployment
-        ↓
-Building Production-Ready Applications
+```mermaid
+flowchart LR
+    A[Backend<br/>Architecture] --> B[REST APIs &<br/>Authentication]
+    B --> C[Database<br/>Design]
+    C --> D[System<br/>Design]
+    D --> E[Docker &<br/>Deployment]
+    E --> F[Scalable<br/>Full-Stack Apps]
 ```
+
+---
+
+## 📌 Featured Projects
+
+<!-- Replace REPO_NAME_1 / REPO_NAME_2 with your real repository names -->
+<p align="center">
+  <a href="https://github.com/santa36264/REPO_NAME_1">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=santa36264&repo=REPO_NAME_1&theme=tokyonight&hide_border=true" alt="Project 1" />
+  </a>
+  <a href="https://github.com/santa36264/REPO_NAME_2">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=santa36264&repo=REPO_NAME_2&theme=tokyonight&hide_border=true" alt="Project 2" />
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=santa36264&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santa36264&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=santa36264&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=santa36264&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/santa36264/santa36264/output/github-snake-dark.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/santa36264/santa36264/output/github-snake.svg" />
+  </picture>
+</p>
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, learning new technologies, and exploring opportunities to build meaningful software.
+<p align="center">
+  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://t.me/YOUR_TELEGRAM"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://YOUR_PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+</p>
 
-<div align="center">
+<p align="center"><i>💬 Always happy to talk about web development, APIs, and building useful products.</i></p>
 
-<a href="https://github.com/santa36264">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<!-- Replace with your actual LinkedIn profile URL -->
-<a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<!-- Replace with your actual portfolio URL -->
-<a href="https://portfolio-ds2i.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<a href="https://contra.com/">
-  <img src="https://img.shields.io/badge/Contra-000000?style=for-the-badge&logo=contra&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 "Building today. Engineering tomorrow."
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=120&section=footer"/>
-
-</div>
+<!-- Animated waving footer -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="Footer" />
